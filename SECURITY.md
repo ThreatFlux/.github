@@ -24,7 +24,9 @@ Please include:
 
 ## Supported versions
 
-Security fixes go into the latest release of each project. Please upgrade to it before you report a problem, and tell us if it is still there.
+Security fixes go into the latest release of each project, or into the default branch of projects without releases.
+
+Report privately as soon as you find a problem. If you can, tell us whether it still occurs in the latest release or, for projects without releases, in the latest commit on the default branch.
 
 ## Good-faith research
 
